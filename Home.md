@@ -3,7 +3,7 @@
 ## Inhoudsopgave 
 
  * [Custom properties](#custom-properties)
- * [Media-Queries] (#media-queries)
+ * [Media queries] (#media-queries)
 
 ### Custom-properties
 Na de talk over custom properties was ik gelijk van plan om het toe te passen in mijn projecten. Tijdens de talk werd er namelijk gezegd dat custom properties zorgen voor structuur en overzicht in je code. Dit sprak mij dus enorm aan.
@@ -21,7 +21,7 @@ Bij een project waar we later aan hebben gewerkt heb ik weer custom properties g
 Het is dus erg simpel, maar ook erg handig om te gebruiken. 
 
 
-### Media-queries
+### media-queries
 Media-queries is een manier om je website responsive te maken, ik heb deze laatst toegepast bij een project. Ik ben mobile-first begonnen, om mijn weg richting dekstop te werken heb ik media queries toegepast. 
 
 Dit was de eerste keer dat ik met media-queries bezig ben geweest. Ik had het eerlijk gezegd moeilijker ingeschat. Het is natuurlijk veel werk gezien je best veel aan moet passen, maar het is geen hogere wiskunde. Op zich ben ik best trots op mijzelf, gezien het de eerste keer was dat ik media queries heb toegepast. 
