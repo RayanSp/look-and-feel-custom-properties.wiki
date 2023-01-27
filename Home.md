@@ -2,10 +2,7 @@
 
 ## Inhoudsopgave 
 
-  * [Custom properties](#custom properties)
-  * [Opdracht](#opdracht)
-  * [Opdracht](#opdracht)
-  * [Opdracht](#opdracht)
+ * [Custom properties](#customproperties)
  * [Custom properties] #custom properties
  * [Media Queries] #media queries
 
