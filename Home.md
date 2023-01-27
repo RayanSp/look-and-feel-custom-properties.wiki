@@ -9,6 +9,7 @@
 Na de talk over custom properties was ik gelijk van plan om het toe te passen in mijn projecten. Tijdens de talk werd er namelijk gezegd dat custom properties zorgen voor structuur en overzicht in je code. Dit sprak mij dus enorm aan.
 
 **Het gebruik**
+
 Het gebruik van custom properties was naar mijn mening erg simpel. Je begint met een *root:-selector*. In deze selector kan je elementen toevoegen waarvan jij denkt dat die vaak gebruikt gaan worden. In mijn geval was dat vooral kleurgebruik. Hieronder zie je een foto waarin ik custom properties gebruik door middel van de root-selector en daaronder wat kleuren heb toegevoegd. 
 
 <img width="221" alt="Schermafbeelding 2023-01-27 om 12 42 54" src="https://user-images.githubusercontent.com/112861069/215077685-fa70e666-a509-406f-a4b7-0b7c03d37271.png">
@@ -26,6 +27,7 @@ Media-queries is een manier om je website responsive te maken, ik heb deze laats
 Dit was de eerste keer dat ik met media-queries bezig ben geweest. Ik had het eerlijk gezegd moeilijker ingeschat. Het is natuurlijk veel werk gezien je best veel aan moet passen, maar het is geen hogere wiskunde. Op zich ben ik best trots op mijzelf, gezien het de eerste keer was dat ik media queries heb toegepast. 
 
 **Het gebruik**
+
 Hieronder is een foto te zien van mijn code waar ik media-queries toepas. Dit was de eerste keer, dus om te testen heb ik bij een min-width de background-color aangepast om te kijken of alles werkte. Dat ging gelijk top.
 
 <img width="375" alt="Schermafbeelding 2023-01-27 om 12 33 47" src="https://user-images.githubusercontent.com/112861069/215078262-f0b3f33e-462f-44e8-abf2-e29c983d5a0e.png">
