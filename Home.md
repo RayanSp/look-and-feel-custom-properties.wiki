@@ -3,7 +3,7 @@
 ## Inhoudsopgave 
 
  * [Custom properties](#custom-properties)
- * [Media Queries] (#media-queries)
+ * [Media-Queries] (#media-queries)
 
 ### Custom-properties
 Na de talk over custom properties was ik gelijk van plan om het toe te passen in mijn projecten. Tijdens de talk werd er namelijk gezegd dat custom properties zorgen voor structuur en overzicht in je code. Dit sprak mij dus enorm aan.
